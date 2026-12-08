@@ -10,3 +10,5 @@ There is also a trinketlist class script, which documents every trinket that wil
 waterlevelpercentscore script was updated to have a separate water regen method for external effects, basically anything that would regen water that isn't an oasis or other world object. This also includes an independent variable for water regen amount for these external effects.
 
 Added a prefab object that the player walks into and picks up, then gets its effect.
+
+<iframe width="1521" height="561" src="https://www.youtube.com/embed/9-cUpletFzQ" title="2026 12 07 22 16 15" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
