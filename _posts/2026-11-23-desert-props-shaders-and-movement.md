@@ -18,8 +18,8 @@ The lizard had a tendency to lose contact with the ground when surfing downhill,
 <iframe
   width="100%"
   height="480"
-  src="https://www.youtube.com/embed/mwi88rrtq5g"
-  title="Lizard Wizard devlog"
+  src="https://www.youtube.com/embed/5f-JzhgmLgU"
+  title="Lizard Wizard movement and collision"
   referrerpolicy="strict-origin-when-cross-origin"
   frameborder="0"
   allowfullscreen>
