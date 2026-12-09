@@ -17,12 +17,3 @@ I finally got around to revisiting the lizard's animations. I added crawling ani
 
 I also added fruit to the cacti. You can collect the lower fruit while surfing or use Xavier's spit spell to shoot down the ones further up. I wanted players to have another way of replenishing water while traveling between the oases Ibrahim worked on.
 
-<iframe
-  width="100%"
-  height="480"
-  src="https://www.youtube.com/embed/5f-JzhgmLgU"
-  title="Lizard Wizard devlog"
-  referrerpolicy="strict-origin-when-cross-origin"
-  frameborder="0"
-  allowfullscreen>
-</iframe>
